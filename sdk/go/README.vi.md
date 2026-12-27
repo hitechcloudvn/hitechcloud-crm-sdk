@@ -10,11 +10,11 @@ Chỉ dùng thư viện chuẩn — không phụ thuộc bên thứ ba.
 ## Cài đặt
 
 ```bash
-go get github.com/hitechcloudvn/hitechcloud-crm-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go
 ```
 
 ```go
-import crm "github.com/hitechcloudvn/hitechcloud-crm-sdk/go"
+import crm "github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go"
 ```
 
 ## Xác thực

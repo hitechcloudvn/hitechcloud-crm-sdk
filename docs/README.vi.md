@@ -29,7 +29,7 @@ bạn.
 | Node.js / TypeScript | `@hitechcloudvn/crm-sdk` (npm) |
 | Python | `hitechcloud-crm` (PyPI) |
 | PHP | `hitechcloudvn/crm-sdk` (Composer) |
-| Go | `github.com/hitechcloudvn/hitechcloud-crm-sdk/go` |
+| Go | `github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go` |
 | Java | `vn.hitechcloud:crm-sdk` (Maven) |
 
 ## Tài nguyên
