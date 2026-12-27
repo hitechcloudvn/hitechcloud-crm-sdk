@@ -22,7 +22,7 @@ Docs: [developers.hitechcloud.vn](https://developers.hitechcloud.vn)
 | Node.js / TypeScript | `@hitechcloudvn/crm-sdk` (npm) | `sdk/nodejs/package.json` |
 | Python | `hitechcloud-crm` (PyPI) | `sdk/python/pyproject.toml` |
 | PHP | `hitechcloudvn/crm-sdk` (Composer) | `sdk/php/composer.json` |
-| Go | `github.com/hitechcloudvn/hitechcloud-crm-sdk/go` | `sdk/go/go.mod` |
+| Go | `github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go` | `sdk/go/go.mod` |
 | Java | `vn.hitechcloud:crm-sdk` (Maven) | `sdk/java/pom.xml` |
 
 ## Resources covered
@@ -126,11 +126,11 @@ $contacts = $crm->contacts()->list(['lifecycle_stage' => 'customer']);
 ### Go
 
 ```bash
-go get github.com/hitechcloudvn/hitechcloud-crm-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go
 ```
 
 ```go
-import crm "github.com/hitechcloudvn/hitechcloud-crm-sdk/go"
+import crm "github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go"
 
 client, _ := crm.NewClient(
     crm.WithClientCredentials("YOUR_CLIENT_ID", "YOUR_CLIENT_SECRET", "contacts:read contacts:write"),

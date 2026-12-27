@@ -35,7 +35,7 @@ pip install hitechcloud-crm
 composer require hitechcloudvn/crm-sdk
 
 # Go
-go get github.com/hitechcloudvn/hitechcloud-crm-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-crm-sdk/sdk/go
 ```
 
 ```xml
